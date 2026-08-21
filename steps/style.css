@@ -1,0 +1,49 @@
+body{
+    background-color:rgb(247, 188, 39);
+    /* background-color:white; */
+    margin:0;
+    padding:0;
+    color:white;
+    font-size:19px;
+}
+.header{
+    background-color:black;
+    height:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    justify-content:space-between;
+    padding-left:34px;
+    padding-right:34px;
+}
+.join{
+    display:flex;
+    gap:1rem;
+}
+.nav-list{
+    display:flex;
+    gap:1rem;
+    margin-top:5px;
+}
+a{
+    text-decoration:none;
+    color:white;
+}
+a:hover{
+    color:gold;
+}
+button{
+    font-size:17px;
+    border-radius:7px;
+    padding:5px;
+    background-color:goldenrod;
+    border: 2px solid black;
+}
+.livrons{
+    font-size:40px;
+    font-weight:600;
+}
+.welcome-note{
+        background-image: url("../images/food.webp");
+    /* padding-top:160px; */
+}
