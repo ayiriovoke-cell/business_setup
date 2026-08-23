@@ -1,13 +1,19 @@
 body{
-    background-color:rgb(247, 188, 39);
+    background-color:rgb(44, 42, 42);
     /* background-color:white; */
     margin:0;
     padding:0;
     color:white;
-    font-size:19px;
+    font-size:19px;;
+    width:90%;
+    margin:auto;
+}
+
+#body-section{
+   
 }
 .header{
-    background-color:black;
+    background-color:rgb(20, 20, 20);
     height:50px;
     display:flex;
     justify-content:center;
@@ -15,6 +21,15 @@ body{
     justify-content:space-between;
     padding-left:34px;
     padding-right:34px;
+}
+.logo{
+    color:rgb(180, 175, 175);
+    font-size:30px;
+    font-weight:bold;
+}
+.logo:hover{
+    color:rgb(104, 94, 94);
+    cursor:pointer;
 }
 .join{
     display:flex;
@@ -42,8 +57,53 @@ button{
 .livrons{
     font-size:40px;
     font-weight:600;
+    color:rgb(180, 175, 175);
 }
 .welcome-note{
-        background-image: url("../images/food.webp");
-    /* padding-top:160px; */
+    background-image: url("../images/food.webp");
+    background-repeat: no-repeat;
+    background-size:cover;
+    height:450px;
+    padding-top:160px;
+    padding-bottom:40px;
+    padding-left:28px;
+    font-size:24px;
+    border-radius:;
+}
+.welcome-note p{
+    width:370px;
+}
+#explore{
+    height:40px;
+    font-size:22px;
+}
+.vegetarian{
+    background-image: url("../images/vegetable.jpeg");
+    background-repeat: no-repeat;
+    background-size:cover;
+    height:490px;
+    padding-top:90px;
+    padding-left:28px;
+    padding-bottom:45px;
+    font-size:24px;
+    color:rgb(247, 241, 241)
+}
+.box{
+    width:370px;
+    padding-bottom:16px;
+    padding-top:16px;
+    border-bottom:2px solid silver;
+}
+.note{
+    font-size:24px;
+}
+.salad{
+    font-size:26px;
+    font-weight: 550;
+}
+footer{
+    background-color:black;
+    display:flex;
+    justify-content:center;
+    align-items: center;
 }
