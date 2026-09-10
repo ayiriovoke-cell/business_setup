@@ -4,21 +4,27 @@ body{
     margin:0;
     padding:0;
     color:white;
-    font-size:19px;;
-    width:90%;
-    margin:auto;
+    font-size:20px;
+    max-width:100%;
+    margin: auto;
 }
 
 #body-section{
-   
+   display:flex;
+   flex-direction: column;
+   box-sizing:border-box;
+   overflow-x: auto;
 }
 .header{
     background-color:rgb(20, 20, 20);
-    height:50px;
+    box-sizing:border-box;
+    min-height:50px;
     display:flex;
+    flex-shrink:1;
     justify-content:center;
     align-items:center;
     justify-content:space-between;
+    flex-wrap: wrap;
     padding-left:34px;
     padding-right:34px;
 }
@@ -51,37 +57,40 @@ button{
     font-size:17px;
     border-radius:7px;
     padding:5px;
+    min-width:7vw;
     background-color:goldenrod;
     border: 2px solid black;
 }
 .livrons{
     font-size:40px;
     font-weight:600;
-    color:rgb(180, 175, 175);
+    color:#b4afaf;
 }
 .welcome-note{
-    background-image: url("../images/food.webp");
+    background-image:url("../images/food.webp");
+    background-position:center;
     background-repeat: no-repeat;
     background-size:cover;
-    height:450px;
-    padding-top:160px;
-    padding-bottom:40px;
+    min-height:60vh;
+    max-width:100%;
     padding-left:28px;
+    align-items:center;
+    padding-top:7em;
     font-size:24px;
-    border-radius:;
 }
 .welcome-note p{
     width:370px;
 }
 #explore{
-    height:40px;
+    height:40%;
     font-size:22px;
 }
 .vegetarian{
-    background-image: url("../images/vegetable.jpeg");
+    background-image:url("../images/vegetable.jpeg");
+    background-position: center;
     background-repeat: no-repeat;
     background-size:cover;
-    height:490px;
+    /* height:60%; */ 
     padding-top:90px;
     padding-left:28px;
     padding-bottom:45px;
@@ -99,11 +108,143 @@ button{
 }
 .salad{
     font-size:26px;
-    font-weight: 550;
+    font-weight:400;
+    font-weight: 550
 }
 footer{
     background-color:black;
     display:flex;
     justify-content:center;
     align-items: center;
+}
+@media (max-width: 768px) {
+    body{
+    background-color:rgb(44, 42, 42);
+    /* background-color:white; */
+    margin:0;
+    padding:0;
+    color:white;
+    font-size:20px;
+    max-width:100%;
+    min-height:100vh;
+}
+
+#body-section{
+   display:flex;
+   flex-direction: column;
+   box-sizing:border-box;
+   min-width:100%;
+   min-height:100vh;
+}
+.header{
+    background-color:rgb(20, 20, 20);
+    box-sizing:border-box;
+    min-height:20px;
+    display:flex;
+    flex-shrink:1;
+    justify-content:center; 
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    padding-left:34px;
+    padding-right:34px;
+}
+.logo{
+    color:rgb(180, 175, 175);
+    font-size:20px;
+}
+.logo:hover{
+    color:rgb(104, 94, 94);
+    cursor:pointer;
+}
+.join{
+    display:flex;
+    gap:1rem;
+}
+.nav-list{
+    display:flex;
+    gap:1rem;
+    margin-top:5px;
+}
+a{
+    text-decoration:none;
+    color:white;
+}
+a:hover{
+    color:gold;
+}
+button{
+    font-size:inherit;
+    border-radius:7px;
+    width:20vw;
+    background-color:goldenrod;
+    border: 2px solid black;
+}
+.livrons{
+    font-size:100%;
+    font-weight:500;
+    color:#b4afaf;
+}
+.welcome-note{
+    background-image:url("../images/food.webp");
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    max-height:100%;
+    max-width:100%;
+    padding-left:28px;
+    align-items:center;
+    padding-top:10px;
+    font-size:24px;
+}
+.p{
+    width:65vw;
+    padding-top:1.5cqmin;
+    padding-bottom:1.5cqmin;
+}
+#explore{
+    height:4vh;
+    font-size:16px;
+    background-color:goldenrod;
+    border: 2px solid black;
+    border-radius:7px;
+    width:30vw;
+}
+.vegetarian{
+    background-image:url("../images/vegetable.jpeg");
+    font-size:inherit;
+    background-position:center;
+    background-repeat: no-repeat;
+    background-size:cover;
+    max-height:100%;
+    max-width:100%;
+    padding-left:28px;
+    align-items:center;
+    padding-top:10px;
+    padding-bottom:10px;
+    font-size:24px;
+    color:rgb(247, 241, 241)
+}
+.box{
+    width:370px;
+    padding-bottom:16px;
+    padding-top:16px;
+    border-bottom:2px solid silver;
+}
+.note{
+    font-size:inherit;
+}
+.salad{
+    font-size:inherit;
+    font-weight:550;
+}
+.foot {
+    background-color: black;
+    min-height: 60px;
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:0 20px;
+}
 }
